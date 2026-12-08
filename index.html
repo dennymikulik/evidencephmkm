@@ -1186,6 +1186,9 @@
             <div class="text-xs text-slate-400 mt-0.5 truncate">
               ${escapeHtml(formatDateTimeCs(trip.timeStart))} → ${escapeHtml(formatDateTimeCs(trip.timeEnd))}
             </div>
+            <div class="text-xs sm:text-sm font-extrabold text-emerald-300 mt-1">
+              (${Number.isFinite(trip.kmStart) ? trip.kmStart.toLocaleString('cs-CZ') : '—'} → ${Number.isFinite(trip.kmEnd) ? trip.kmEnd.toLocaleString('cs-CZ') : '—'} km)
+            </div>
           `;
 
           const right = document.createElement('div');
@@ -1219,15 +1222,15 @@
                 <span class="text-slate-400 text-xs block">Celkem ujeto</span>
                 <span class="font-bold text-emerald-300">${Number.isFinite(trip.drivenKm) ? trip.drivenKm.toLocaleString('cs-CZ') + ' km' : '—'}</span>
               </div>
-              <div class="bg-slate-900/80 rounded-xl p-2.5">
-                <span class="text-slate-400 text-xs block">Odjezd</span>
-                <span class="font-semibold text-white">${escapeHtml(formatDateTimeCs(trip.timeStart))}</span>
-                <span class="text-xs text-slate-400 block">Tachometr: ${Number.isFinite(trip.kmStart) ? trip.kmStart.toLocaleString('cs-CZ') + ' km' : '—'}</span>
+              <div class="bg-slate-900/80 border border-emerald-500/25 rounded-xl p-2.5">
+                <span class="text-slate-400 text-xs block">Odjezd (km)</span>
+                <span class="text-base sm:text-lg font-black text-emerald-300 block">${Number.isFinite(trip.kmStart) ? trip.kmStart.toLocaleString('cs-CZ') + ' km' : '—'}</span>
+                <span class="text-xs text-slate-400 block mt-0.5">Čas: ${escapeHtml(formatDateTimeCs(trip.timeStart))}</span>
               </div>
-              <div class="bg-slate-900/80 rounded-xl p-2.5">
-                <span class="text-slate-400 text-xs block">Příjezd</span>
-                <span class="font-semibold text-white">${escapeHtml(formatDateTimeCs(trip.timeEnd))}</span>
-                <span class="text-xs text-slate-400 block">Tachometr: ${Number.isFinite(trip.kmEnd) ? trip.kmEnd.toLocaleString('cs-CZ') + ' km' : '—'}</span>
+              <div class="bg-slate-900/80 border border-emerald-500/25 rounded-xl p-2.5">
+                <span class="text-slate-400 text-xs block">Příjezd (km)</span>
+                <span class="text-base sm:text-lg font-black text-emerald-300 block">${Number.isFinite(trip.kmEnd) ? trip.kmEnd.toLocaleString('cs-CZ') + ' km' : '—'}</span>
+                <span class="text-xs text-slate-400 block mt-0.5">Čas: ${escapeHtml(formatDateTimeCs(trip.timeEnd))}</span>
               </div>
               <div class="bg-slate-900/80 rounded-xl p-2.5">
                 <span class="text-slate-400 text-xs block">Natankovaná nafta / PHM</span>
