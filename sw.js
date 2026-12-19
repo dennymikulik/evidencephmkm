@@ -1,4 +1,4 @@
-const CACHE_NAME = 'phm-kalkulacka-v2';
+const CACHE_NAME = 'denik-ridice-v1';
 const ASSETS = [
   './',
   './index.html',
