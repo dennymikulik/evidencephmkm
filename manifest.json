@@ -1,6 +1,6 @@
 {
-  "name": "Deník Řidiče",
-  "short_name": "Deník Řidiče",
+  "name": "Kalkulačka PHM/KM",
+  "short_name": "PHM/KM Evidence",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
