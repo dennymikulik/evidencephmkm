@@ -1,4 +1,4 @@
-const CACHE_NAME = 'evidence-phm-km-v2';
+const CACHE_NAME = 'evidence-phm-km-v3';
 const ASSETS = [
   './',
   './index.html',
